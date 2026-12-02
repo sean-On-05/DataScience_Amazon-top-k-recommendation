@@ -1,0 +1,12 @@
+Title neighbors and review-order graph ready.
+Generated features for 7999 users.
+Generated features for 15999 users.
+Generated features for 23999 users.
+Generated features for 31999 users.
+Fitted existing
+Fitted order features, same candidates
+Fitted order features + order candidates
+Candidates ceiling: 2758 to 2985; denominator 14817
+existing: 897/14817 = 0.060538571
+order features, same candidates: 942/14817 = 0.063575623
+order features + order candidates: 1041/14817 = 0.070257137

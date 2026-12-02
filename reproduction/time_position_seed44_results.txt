@@ -1,0 +1,8 @@
+Title neighbors and review-order graph ready.
+Generated features for 7999 users.
+Generated features for 15999 users.
+Generated features for 23999 users.
+Generated features for 31999 users.
+44 existing fitted
+44 position and time fitted
+44 hits [1095 1135] denom 14817 recall [0.0739016 0.0766012] paired 95% interval [0.00101876 0.00441553]

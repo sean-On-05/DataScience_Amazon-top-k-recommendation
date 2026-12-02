@@ -1,0 +1,26 @@
+seed 42: baseline fitted
+seed 42: latent candidate pool ready
+seed 42: added title, co-review and order scores for novel candidates
+seed 42: combined reranker fitted
+seed 42: baseline=1093/14817 (0.073766619); novel candidate hits=288
+seed 42, existing prior: recall=0.074576500, gains=104, losses=92, novel top20=0, novel ranks21–50=27
+seed 42, shared latent prior: recall=0.074374030, gains=124, losses=115, novel top20=5, novel ranks21–50=47
+seed 43: baseline fitted
+seed 43: latent candidate pool ready
+seed 43: added title, co-review and order scores for novel candidates
+seed 43: combined reranker fitted
+seed 43: baseline=1060/14817 (0.071539448); novel candidate hits=281
+seed 43, existing prior: recall=0.073024229, gains=109, losses=87, novel top20=3, novel ranks21–50=27
+seed 43, shared latent prior: recall=0.074441520, gains=141, losses=98, novel top20=12, novel ranks21–50=41
+Title neighbors and review-order graph ready.
+Generated features for 7999 users.
+Generated features for 15999 users.
+Generated features for 23999 users.
+Generated features for 31999 users.
+seed 44: baseline fitted
+seed 44: latent candidate pool ready
+seed 44: added title, co-review and order scores for novel candidates
+seed 44: combined reranker fitted
+seed 44: baseline=1135/14817 (0.076601201); novel candidate hits=269
+seed 44, existing prior: recall=0.077276102, gains=97, losses=87, novel top20=0, novel ranks21–50=22
+seed 44, shared latent prior: recall=0.077478572, gains=119, losses=106, novel top20=5, novel ranks21–50=40

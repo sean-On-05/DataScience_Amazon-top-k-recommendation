@@ -271,3 +271,7 @@ OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 python3 order_rerank_submission.py
 ```
 
 기본 입력은 `data/train.csv`, `data/test.csv`, `data/sample_submission.csv`, `data/item_meta.jsonl`, `data/train_reviews.jsonl`입니다. 재정렬 학습에는 시드 42 검증 분할의 후보와 정답을 사용하며, 제출 후보는 전체 학습 데이터에서 다시 계산합니다. [Kaggle 제출용 CSV](order_rerank_submission.csv)
+
+## 제출 파일 및 검증 재현 코드
+
+[마지막 세 제출본, 인기순 CSV 및 저장순서 시드 42·43 재현 가이드](reproduction/README.md)
